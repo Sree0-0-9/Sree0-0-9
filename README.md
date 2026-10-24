@@ -1,41 +1,91 @@
 # Hi, I'm Sreenath Suman
 
-Focused on credit risk, lending assessment, underwriting support, and business analytics, turning customer-facing credit experience into analytics projects across fintech, forecasting, customer behaviour, Power BI dashboards, automation, and decision-support models.
+## Lending Specialist | Business Analyst | Data Analyst
 
-I bring hands-on experience in credit assessment, underwriting support, affordability and repayment-capacity review, KYC/compliance checks, financial documentation review, customer discussions, lending decision support, portfolio monitoring, and research analytics. I completed a Master of Business Analytics at the University of Auckland, specialising in Financial Technology, with applied projects across Python, SQL/SQLite, Power BI, R, Excel, machine learning, data warehousing, financial modelling, and business decision support.
+I work across three connected professional areas: helping customers make informed lending decisions, improving business processes and systems, and turning complex data into practical insights.
+
+I bring more than five years of financial services experience covering customer needs assessment, credit and affordability analysis, lending operations, stakeholder engagement, process improvement, system enhancement, portfolio reporting and team leadership. I also hold a Master of Business Analytics from the University of Auckland, specialising in Financial Technology, with applied capability across SQL, Python, Power BI, R, Excel, machine learning and data modelling.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Sree0--0--9-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sree0-0-9)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sreenath%20Suman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sreenathsuman)
 [![Email](https://img.shields.io/badge/Email-sreenathsuman1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sreenathsuman1@gmail.com)
 [![Location](https://img.shields.io/badge/Auckland-New%20Zealand-0078D4?style=for-the-badge)](https://github.com/Sree0-0-9)
 
-## Professional Focus
+## Three Professional Pillars
 
-- Credit assessment, lending decision support, underwriting support, and credit risk review
-- Business analytics for fintech, customer behaviour, operations, and strategic decision-making
-- Data cleaning, modelling, reporting, dashboarding, and communicating insights for business users
-- Practical portfolio work across Python, SQL/SQLite, Power BI, R, Excel, and project analytics
+| Lending Specialist | Business Analyst | Data Analyst |
+| --- | --- | --- |
+| Customer needs assessment and lending solutions | Stakeholder discovery and requirements clarification | Data extraction, cleaning and transformation |
+| Credit, affordability and repayment capacity analysis | Current process analysis and workflow improvement | SQL, Python, R, Excel and Power BI |
+| Application management from enquiry to loan generation | Business rules, documentation and system enhancement | Data quality, reconciliation and validation |
+| KYC, customer due diligence and lending documentation | Operational problem solving and change support | Dashboards, reporting and insight communication |
+| Portfolio monitoring, arrears control and customer relationships | Cross functional collaboration and user training | Statistical analysis and machine learning |
+| Sales planning, target delivery and responsible lending | Clear recommendations for technical and business teams | Decision support for financial and operational teams |
 
-## Professional Experience
+## Professional Experience and Impact
 
-**Research Analyst Intern | Technology Investment Network (TIN)**  
-*Apr 2026 - Jul 2026 | Auckland, New Zealand*  
-Supporting technology-sector research, data validation, reporting, and Python-based automation for Power BI-ready workflows.
+### Research Analyst Intern | Technology Investment Network
+**Data Analysis, Stakeholder Requirements and Process Automation**
+*Auckland, New Zealand | Apr 2026 to Jul 2026*
 
-**Assistant Manager Credit | Leap Finance**  
-*Nov 2021 - Mar 2025 | Bengaluru, India*  
-Assessed international education loan applications through credit analysis, affordability assessment, customer discussions, KYC, and underwriting support.
+- Researched and validated company, financial and market information across datasets containing more than **10,000 records**.
+- Worked with five stakeholders to clarify reporting requirements, investigate incomplete or inconsistent information and produce accurate, traceable outputs.
+- Used **SQL, Python, Excel and Power BI** to automate a recurring data preparation and reporting workflow, reducing completion time from approximately two weeks to several hours.
 
-**Credit Manager | The Muthoot Group**  
-*Sep 2019 - May 2021 | India*  
-Evaluated personal loan applications, conducted customer discussions and field verification, and supported responsible lending decisions.
+### Assistant Manager Credit | Leap Finance
+**Lending, Business Process Improvement and Performance Analysis**
+*Bengaluru, India | Nov 2021 to Mar 2025*
 
-## Featured Work
+- Managed **250 to 280 education loan applications monthly**, conducting customer discussions, affordability analysis, credit assessment, KYC, documentation and ongoing portfolio reviews.
+- Used **SQL** to organise lending data and support Credit Management System improvements that reduced processing time, accelerated decisions and increased team output by **30%**.
+- Delivered fortnightly Power BI and PowerPoint updates to Credit Heads, Vice Presidents and Business Heads, translating portfolio data and product progress into clear actions.
 
-- Built fintech lending models using borrower attributes to analyse loan interest rate drivers.
-- Designed Power BI and R-based analytics workflows for Netflix content clustering and customer behaviour analysis.
-- Developing Python and one-click batch-file automation that supports data processing, reporting graphs, and Power BI dashboard visualisation workflows.
-- Created SQL/SQLite, Excel, Python, and project analytics portfolio work across finance, tourism, retirement planning, and scheduling risk.
+### Credit Manager | The Muthoot Group
+**Consumer Lending, Systems Coordination and Portfolio Reporting**
+*Greater Chennai, India | Sep 2019 to May 2021*
+
+- Assessed **25 to 30 personal loan applications daily**, completed customer verification, exercised delegated lending authority and supported responsible lending decisions.
+- Developed a real time application tracking system that improved workflow visibility, documentation follow up, record retrieval and performance monitoring.
+- Analysed lending performance and presented regular Power BI and PowerPoint updates to senior credit and business leaders while supervising four Credit Processing Assistants.
+
+### Process Associate | Accenture
+**Financial Operations, Process Controls and Data Accuracy**
+*Chennai, India | Feb 2017 to Aug 2017*
+
+- Processed **80 to 100 invoices daily** using Oracle and Excel, applying validation and matching controls while maintaining approximately **98% accuracy**.
+- Reconciled vendor accounts, investigated discrepancies and supported payment processing, reporting and month end activities.
+
+## Skills and Tools
+
+| Capability | Tools and methods |
+| --- | --- |
+| Lending and credit | Customer needs analysis, affordability, repayment capacity, credit assessment, KYC, due diligence, documentation, portfolio monitoring, arrears control |
+| Business analysis | Stakeholder engagement, requirements clarification, process analysis, workflow improvement, business rules, system enhancement, training, change support |
+| Data analysis | SQL, Python, pandas, NumPy, R, Excel, data cleaning, transformation, reconciliation, exploratory analysis |
+| Business intelligence | Power BI, DAX, Power Query, Matplotlib, Seaborn, ggplot2, dashboards, data storytelling |
+| Data management | SQLite, relational modelling, star schemas, joins, aggregation, data quality and traceability |
+| Advanced analytics | Regression, decision trees, random forests, LightGBM, clustering, model evaluation and sensitivity analysis |
+| Delivery and communication | PowerPoint, senior stakeholder presentations, team leadership, documentation, training and continuous improvement |
+
+## Selected Portfolio
+
+### Lending and Financial Decision Support
+
+- [Risk Based Loan Pricing Analysis](https://github.com/Sree0-0-9/lendingclub-loan-interest-rate-modelling) analyses **14,746 lending records** to evaluate how borrower risk characteristics influence interest rates using Python and decision tree regression.
+- [Superannuation and Retirement Planning Sensitivity Analysis](https://github.com/Sree0-0-9/superannuation-retirement-planning-sensitivity-analysis) evaluates retirement outcomes across changing contribution, return, inflation and asset allocation assumptions.
+- [Portfolio Risk Factor Modelling](https://github.com/Sree0-0-9/portfolio-risk-factor-modelling) estimates market, size and value factor exposure using Python, financial modelling and the Fama French framework.
+
+### Business Analysis and Operational Decision Support
+
+- [Conference Project Scheduling Analysis](https://github.com/Sree0-0-9/conference-project-scheduling-analysis) evaluates delivery feasibility, critical paths, cost trade offs, schedule risk and improvement options.
+- [Macroeconomic Data Warehouse](https://github.com/Sree0-0-9/macroeconomic-data-warehouse-sqlite) translates reporting needs into a structured SQLite warehouse with fact tables, dimensions and reusable analytical queries.
+- [Global Tourism Recovery Analysis](https://github.com/Sree0-0-9/tourism-recovery-analysis) integrates multiple data sources to investigate recovery patterns and communicate evidence based business insights.
+
+### Data Analysis and Predictive Insights
+
+- [PlatefulNZ Customer Churn Prediction](https://github.com/Sree0-0-9/platefulnz-customer-churn-prediction) compares predictive models to identify customer retention drivers and at risk segments.
+- [House Price Prediction](https://github.com/Sree0-0-9/house-price-prediction) cleans complex housing data, compares regression models and interprets the principal drivers of property value.
+- [Netflix Content Clustering and Power BI Dashboard](https://github.com/Sree0-0-9/netflix-content-clustering-powerbi) combines R, clustering and Power BI to examine content segments, ratings, genres, countries and strategic trends.
 
 ## Technical Toolkit
 
@@ -47,47 +97,11 @@ Evaluated personal loan applications, conducted customer discussions and field v
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![Project Libre](https://img.shields.io/badge/Project%20Libre-2E7D32?style=for-the-badge)
 
-## Analytics Skills
+## Education and Credentials
 
-| Area | Tools and methods |
-| --- | --- |
-| Data analysis | Python, pandas, NumPy, R, Excel, data cleaning, feature engineering |
-| Databases | SQL, SQLite, star schema design, fact/dimension modelling, joins, aggregation |
-| Visualisation | Power BI, DAX, Power Query, Matplotlib, Seaborn, ggplot2, dashboard storytelling |
-| Automation | Python scripting, batch files, workflow automation, Power BI process support |
-| Machine learning | Regression, decision trees, random forests, LightGBM, clustering, model evaluation |
-| Finance analytics | Credit assessment, affordability, repayment capacity, FOIR, DTI, LTV, Fama-French modelling |
-| Project management | Project Libre, critical path analysis, crashing analysis, risk-aware delivery planning |
-
-## Portfolio Projects
-
-These are academic and applied analytics projects prepared as public portfolio repositories with cleaned notebooks, reports, datasets, and documentation.
-
-| Project | Summary | Tools |
-| --- | --- | --- |
-| [LendingClub Loan Interest Rate Modelling](https://github.com/Sree0-0-9/lendingclub-loan-interest-rate-modelling) | Used borrower and loan attributes to explore loan grade distribution, feature engineering, and tree-based regression for fintech lending analysis. | Python, scikit-learn, decision trees |
-| [Macroeconomic Data Warehouse](https://github.com/Sree0-0-9/macroeconomic-data-warehouse-sqlite) | Designed a SQLite star schema for macroeconomic indicators, including country, time, measure, activity dimensions and fact tables for GDP growth, PPP expenditure, and productivity. | SQLite, SQL, data warehousing |
-| [House Price Prediction](https://github.com/Sree0-0-9/house-price-prediction) | Prepared imperfect housing data, handled missing values, selected regression models with cross-validation, evaluated performance, and interpreted feature importance. | Python, scikit-learn, GridSearchCV |
-| [Global Tourism Recovery Analysis](https://github.com/Sree0-0-9/tourism-recovery-analysis) | Analysed post-COVID tourism recovery using UN Tourism arrivals, World Bank GDP data, country-code integration, COVID phase labels, and visitor sentiment context. | Python, pandas, NumPy, Seaborn, Matplotlib, NLTK |
-| [PlatefulNZ Customer Churn Prediction](https://github.com/Sree0-0-9/platefulnz-customer-churn-prediction) | Built churn analysis for a NZ meal-kit provider, comparing logistic regression, random forest, and LightGBM to identify retention drivers and at-risk customer segments. | R, predictive analytics, classification, feature engineering |
-| [Netflix Content Clustering and Power BI Dashboard](https://github.com/Sree0-0-9/netflix-content-clustering-powerbi) | Applied k-means clustering to Netflix/movie data using genre, duration, country, and critic score features, with dashboard pages for ratings, country trends, and content strategy. | R, Power BI, k-means, PCA, ggplot2 |
-| [Superannuation Retirement Planning Sensitivity Analysis](https://github.com/Sree0-0-9/superannuation-retirement-planning-sensitivity-analysis) | Modelled retirement readiness using annuity logic, Monte Carlo-style scenario analysis, and sensitivity testing across contribution, return, inflation, and allocation assumptions. | Excel, financial modelling, sensitivity analysis |
-| [Portfolio and Risk Factor Modelling](https://github.com/Sree0-0-9/portfolio-risk-factor-modelling) | Simulated stochastic processes and estimated a Fama-French three-factor model for a buy-and-hold technology portfolio. | Python, NumPy, pandas, statsmodels, yfinance |
-| [Conference Project Scheduling Analysis](https://github.com/Sree0-0-9/conference-project-scheduling-analysis) | Evaluated project completion risk using critical path analysis, scenario crashing, cost trade-offs, and confidence-based delivery planning. | Project Libre, Excel, project analytics |
-
-## Credit Risk and Lending Background
-
-- Assessed customer creditworthiness using income, liabilities, repayment behaviour, and financial documentation.
-- Supported consumer and SME lending decisions using internal policy, risk indicators, and structured credit frameworks.
-- Evaluated affordability, repayment capacity, exposure levels, and early signs of repayment stress.
-- Worked with KYC, responsible lending principles, compliance checks, stakeholder communication, and credit record accuracy.
-- Experienced with credit appraisal, underwriting, risk assessment, audit support, Excel-based analysis, MYOB, CRM, and loan origination systems.
-
-## Currently Building
-
-- Additional public GitHub versions of my university analytics projects with reproducible notebooks and clear READMEs
-- Power BI dashboards and workflow automation for research, portfolio, customer, and risk analysis
-- A fintech analytics portfolio connecting credit risk experience with Python, SQL, R, and business intelligence
+- **Master of Business Analytics, Financial Technology** | University of Auckland
+- **Bachelor of Commerce, Accounting, Finance and Economics** | University of Madras
+- **Certified Counter Terrorist Financing Analyst** | AGZ Institute
 
 ## Connect
 
@@ -97,4 +111,4 @@ These are academic and applied analytics projects prepared as public portfolio r
 
 ---
 
-I am building my portfolio around the intersection of credit risk, fintech, business analytics, and practical decision-support systems.
+Open to opportunities where lending knowledge, business analysis and data analysis can independently or collectively improve customer outcomes, business processes and evidence based decision making.
