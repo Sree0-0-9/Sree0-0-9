@@ -1,6 +1,6 @@
 # Hi, I'm Sreenath Suman
 
-## Business Analyst | Lending Specialist | Data Analyst
+## Data Analyst | Financial Analysis | Business Analyst
 
 I work across three connected professional areas: analysing and transforming business processes and systems, helping customers make informed lending decisions, and turning complex data into practical insights.
 
@@ -13,7 +13,7 @@ I bring more than five years of financial services experience covering customer 
 
 ## Three Professional Pillars
 
-| Business Analyst | Lending Specialist | Data Analyst |
+| Data Analyst | Financial Analysis | Business Analyst |
 | --- | --- | --- |
 | Stakeholder discovery and requirements clarification | Customer needs assessment and lending solutions | Data extraction, cleaning and transformation |
 | Current process analysis and workflow improvement | Credit, affordability and repayment capacity analysis | SQL, Python, R, Excel and Power BI |
