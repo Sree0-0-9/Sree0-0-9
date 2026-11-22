@@ -1,97 +1,68 @@
-# Hi, I'm Sreenath Suman
+# Sreenath Suman
 
-## Data Analyst | Finance Analyst | Business Analyst
+### Finance, Data and Business Analysis Through Projects
 
-I turn complex financial, operational and customer data into trusted models, clear reporting and practical business improvements.
+I build analytical projects that begin with a business question and end with a practical decision. My portfolio combines financial modelling, predictive analytics, data architecture, reporting and process improvement.
 
-I bring more than five years of experience across financial services, business performance, data analysis, systems improvement and New Zealand technology research. My work combines financial and commercial analysis, SQL and business intelligence, stakeholder requirements, process design, testing and reporting automation. I hold a Master of Business Analytics from the University of Auckland, specialising in Financial Technology, an MBA in Finance and Marketing and a Bachelor of Commerce in Accounting, Finance and Economics.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Sree0--0--9-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sree0-0-9)
+[![Digital Portfolio](https://img.shields.io/badge/Explore-Digital%20Portfolio-6C63FF?style=for-the-badge)](https://sree0-0-9.github.io/Sreenath_Digital_Resume/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sreenath%20Suman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sreenathsuman)
-[![Email](https://img.shields.io/badge/Email-sreenathsuman1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sreenathsuman1@gmail.com)
-[![Location](https://img.shields.io/badge/Auckland-New%20Zealand-0078D4?style=for-the-badge)](https://github.com/Sree0-0-9)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sreenathsuman1@gmail.com)
 
-## Professional Focus
+## Selected Project Portfolio
 
-| Data Analyst | Finance Analyst | Business Analyst |
+Each repository documents the business problem, analytical method, tools, validation approach, findings and recommended action.
+
+### Finance and Risk Analytics
+
+| Project | Business question and approach | Evidence delivered |
 | --- | --- | --- |
-| Data preparation, integration and validation | Financial planning, budgeting and forecasting | Stakeholder discovery and requirements elicitation |
-| SQL, Python, R, Excel and Power BI | Financial modelling and scenario analysis | Current and future state process analysis |
-| Data quality, reconciliation and traceability | Profitability, cost attribution and variance analysis | User stories, business rules and acceptance criteria |
-| Relational, dimensional and semantic modelling | Management, performance and executive reporting | Product backlog, UAT and solution validation |
-| Statistical analysis and machine learning | Business cases and commercial decision support | Process improvement, documentation and change adoption |
+| **[Portfolio Risk Factor Modelling](https://github.com/Sree0-0-9/portfolio-risk-factor-modelling)** | How are technology portfolio returns explained by market, size and value risk? Built monthly returns and estimated a Fama French three factor model using Python and regression diagnostics. | Factor exposure, model fit and residual analysis across **192 monthly observations** for portfolio review and risk communication. |
+| **[Risk Based Loan Pricing Analysis](https://github.com/Sree0-0-9/lendingclub-loan-interest-rate-modelling)** | How do borrower risk characteristics influence loan pricing? Prepared **14,746 lending records** and modelled nonlinear pricing relationships through decision tree regression. | Interpretable evidence connecting credit grade, debt to income and borrower characteristics with interest rate outcomes. |
+| **[Retirement Planning Sensitivity Analysis](https://github.com/Sree0-0-9/superannuation-retirement-planning-sensitivity-analysis)** | Can projected retirement savings support future expenses under changing assumptions? Built an Excel model using annuity logic, Monte Carlo simulation and sensitivity analysis. | Base, best and stress outcomes covering contributions, returns, inflation, salary growth and asset allocation. |
 
-## Professional Experience and Impact
+### Predictive and Customer Analytics
 
-### Research Analyst | Technology Investment Network
-**Financial Research, Data Quality and Reporting Automation**<br>
-* Auckland, New Zealand | Apr 2026 to Jul 2026*
+| Project | Business question and approach | Evidence delivered |
+| --- | --- | --- |
+| **[PlatefulNZ Customer Churn Prediction](https://github.com/Sree0-0-9/platefulnz-customer-churn-prediction)** | Which subscription customers are most likely to leave and why? Engineered behavioural features and compared logistic regression, random forest and LightGBM models in R. | Actionable retention drivers covering satisfaction, purchasing behaviour, payment issues and engagement. |
+| **[House Price Prediction](https://github.com/Sree0-0-9/house-price-prediction)** | Which property characteristics best explain residential sale prices? Cleaned imperfect housing data and compared tuned regression models using cross validation. | A reproducible Python workflow with model evaluation, feature importance and valuation focused interpretation. |
+| **[Netflix Content Clustering and Power BI](https://github.com/Sree0-0-9/netflix-content-clustering-powerbi)** | How can catalogue content be grouped to support programming and market decisions? Integrated content and ratings data, applied K means clustering and profiled segments. | R based cluster analysis with PCA visualisation and a Power BI dashboard for genre, country, rating and content trends. |
 
-- Integrated financial, product, investment and market information for approximately 60 New Zealand technology companies using **S&P Global Capital IQ, SQL, Python, Excel and SharePoint**.
-- Corrected incomplete, duplicate and inconsistent information across more than **10,000 records**, improving analytical reliability, source traceability and reporting confidence.
-- Partnered with five stakeholders to translate decision needs into data requirements, definitions, quality rules and structured reporting outputs.
-- Automated a recurring data preparation and reporting workflow, reducing delivery time from approximately two weeks to several hours.
-- Presented financial movements, performance trends, information limitations and recommended actions to the Research Head and Managing Director.
+### Data Systems and Business Decision Support
 
-### Finance, Data and Business Performance Analyst | Leap Finance
-**Financial Modelling, Business Intelligence and Systems Transformation**<br>
-*Bengaluru, India | Nov 2021 to Mar 2025*
+| Project | Business question and approach | Evidence delivered |
+| --- | --- | --- |
+| **[Macroeconomic Data Warehouse](https://github.com/Sree0-0-9/macroeconomic-data-warehouse-sqlite)** | How can fragmented economic indicators support repeatable cross country analysis? Designed a SQLite star schema with country, time, measure and activity dimensions. | Reusable fact tables and analytical queries for GDP growth, purchasing power parity expenditure and productivity reporting. |
+| **[Global Tourism Recovery Analysis](https://github.com/Sree0-0-9/tourism-recovery-analysis)** | How did tourism markets recover before, during and after COVID? Standardised country codes and integrated arrivals, GDP and visitor context into a country year panel. | Python analysis showing recovery patterns, economic relationships and markets requiring closer strategic review. |
+| **[Conference Project Scheduling Analysis](https://github.com/Sree0-0-9/conference-project-scheduling-analysis)** | Can a complex event be delivered within its deadline and cost constraints? Compared baseline and accelerated schedules using CPM, PERT, crashing and EVM logic. | ProjectLibre and Excel scenarios identifying critical activities, schedule risk and targeted delivery interventions. |
 
-- Maintained an **Azure SQL Database** and integrated approximately 50,000 customer, application, financial, account and workflow records from five systems using SQL and Power Query.
-- Developed four Power BI dashboards with DAX, enabling 15 to 20 stakeholders to monitor revenue, pricing, profitability, workflow performance, portfolio trends and data quality.
-- Built forecasts and scenario models using demand, conversion, average lending value, pricing, funding costs and expected losses to estimate revenue, margins and resource requirements.
-- Analysed profitability, return on investment, cost attribution and portfolio performance, supporting product settings, system investment and resource allocation decisions.
-- Converted stakeholder needs into process maps, data mappings, business rules and acceptance criteria and completed 40 UAT scenarios, resolving 10 material defects.
-- Supported Credit Management System improvements that reduced processing time from 20 to 10 minutes and increased team output by approximately **30 percent**.
-- Established a data dictionary covering 25 financial and operational KPIs and guided users on reporting definitions, controls and dashboard interpretation.
+## How I Build Analytical Work
 
-### Finance, Data and Systems Analyst | The Muthoot Group
-**Performance Analysis, Product Reporting and Process Improvement**<br>
-*Greater Chennai, India | Sep 2019 to May 2021*
+`Business question` -> `Data preparation` -> `Model or analysis` -> `Validation` -> `Decision and recommendation`
 
-- Integrated approximately 25,000 CRM, application, account and transaction records from four systems using SQL, Power Query and Advanced Excel.
-- Defined 18 KPIs and developed three Power BI dashboards, giving 10 to 15 users consistent visibility of revenue, conversion, account activity, workflow performance and exceptions.
-- Analysed demand, pricing, costs, account activity and product profitability and supported budgets, rolling forecasts and scenario analysis.
-- Documented field mappings, routing rules, business rules and acceptance criteria for CRM lead generation and Core Banking improvements.
-- Completed 30 UAT scenarios and supported resolution of eight significant defects, reducing recurring data quality issues by approximately **25 percent**.
-- Developed a real time application tracker and automated weekly reporting, reducing preparation time from eight hours to two hours.
+The objective is not simply to produce code or a dashboard. It is to create traceable evidence that a finance, operations or product stakeholder can understand and use.
 
-### Junior Finance and Business Data Analyst | Accenture
-**Oracle ERP, Reconciliation and Finance Systems Support**<br>
-*Chennai, India | Feb 2017 to Aug 2017*
+## Capability Glimpse
 
-- Analysed Oracle ERP supplier, invoice, purchase order and payment data using Advanced Excel, improving visibility of expenditure and cost movements.
-- Reconciled ledger, supplier and purchase order records and completed root cause analysis, producing validated corrections for month end reporting.
-- Translated finance stakeholder needs into data requirements, business rules, process maps and acceptance criteria for workflow improvements.
-- Supported UAT, issue management, reporting templates and process guidance, strengthening data accuracy, traceability and consistent system use.
+| Finance | Data | Business |
+| --- | --- | --- |
+| Financial modelling, forecasting, profitability, risk, sensitivity analysis and business cases | SQL, Python, R, Power BI, DAX, Power Query, Excel, Azure SQL, SQLite and machine learning | Requirements, process mapping, business rules, acceptance criteria, Jira, UAT, reporting and decision support |
+| S&P Global Capital IQ and financial statement analysis | Data quality, dimensional modelling, statistics and visualisation | Oracle ERP, CRM, SharePoint, data governance, documentation and automation |
 
-## Skills and Tools
+<details>
+<summary><strong>Professional background and qualifications</strong></summary>
 
-| Capability | Tools and methods |
-| --- | --- |
-| Data analysis and business intelligence | SQL, Python, pandas, NumPy, R, Advanced Excel, Power BI, DAX, Power Query, data visualisation |
-| Finance and performance analysis | Financial modelling, budgeting, forecasting, scenario analysis, profitability, cost attribution, variance analysis, business cases |
-| Business analysis and change | Stakeholder engagement, requirements elicitation, process mapping, user stories, acceptance criteria, Jira, UAT, SOPs, training |
-| Data management and architecture | Azure SQL Database, SQLite, relational modelling, star schemas, fact and dimension tables, data dictionaries, data governance |
-| Advanced analytics | Regression, decision trees, random forests, LightGBM, clustering, Monte Carlo simulation, model evaluation, sensitivity analysis |
-| Enterprise systems | Oracle ERP, S&P Global Capital IQ, CRM, Core Banking platforms, SharePoint, Credit Management Systems |
-| Delivery and communication | Executive reporting, PowerPoint, stakeholder presentations, team leadership, documentation and continuous improvement |
+<br>
 
-## Technical Toolkit
+- More than five years across financial services, business performance, analytics and systems improvement.
+- Research Analyst at Technology Investment Network, with earlier analytical roles across Leap Finance, The Muthoot Group and Accenture.
+- Master of Business Analytics in Financial Technology, University of Auckland.
+- MBA in Finance and Marketing and Bachelor of Commerce in Accounting, Finance and Economics.
+- Certified Counter Terrorist Financing Analyst, two time Employee of the Month and Pan India Top Performer.
+- Based in Auckland with a New Zealand Open Work Visa valid until 3 August 2029, a full New Zealand Driver Licence and active FinTechNZ membership.
 
-![Python](https://img.shields.io/badge/Python%203-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Azure SQL](https://img.shields.io/badge/Azure%20SQL-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Advanced%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+</details>
 
 ## Connect
 
-- Email: [sreenathsuman1@gmail.com](mailto:sreenathsuman1@gmail.com)
+[GitHub](https://github.com/Sree0-0-9) | [LinkedIn](https://www.linkedin.com/in/sreenathsuman) | [Digital Portfolio](https://sree0-0-9.github.io/Sreenath_Digital_Resume/) | [Email](mailto:sreenathsuman1@gmail.com)
