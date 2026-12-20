@@ -1,6 +1,11 @@
-<picture><source media="(max-width: 660px)" srcset="./art/horizon-sm.png"><img src="./art/horizon.png" width="100%" alt="Sreenath Suman | Auckland, New Zealand | Credit risk, finance, business analysis and data"></picture>
+<picture><source media="(max-width: 660px)" srcset="./art/horizon-sm.png"><img src="./art/horizon.png" width="100%" alt="Sreenath Suman | Auckland, New Zealand | Business analysis, data, credit and finance"></picture>
 
-<p align="center"><a href="https://www.linkedin.com/in/sreenathsuman"><strong>LinkedIn</strong></a> · <a href="mailto:sreenathsuman1@gmail.com"><strong>Email</strong></a> · <a href="#project-library"><strong>Library</strong></a> · <a href="#about"><strong>About</strong></a></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sreenathsuman"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./art/nav-linkedin.png" width="42%"><img src="./art/nav-linkedin.png" width="132" alt="LinkedIn"></picture></a>
+  <a href="mailto:sreenathsuman1@gmail.com"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./art/nav-email.png" width="42%"><img src="./art/nav-email.png" width="132" alt="Email"></picture></a>
+  <a href="#project-library"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./art/nav-library.png" width="42%"><img src="./art/nav-library.png" width="132" alt="Library"></picture></a>
+  <a href="#about"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./art/nav-about.png" width="42%"><img src="./art/nav-about.png" width="132" alt="About"></picture></a>
+</p>
 
 ## Selected work
 
