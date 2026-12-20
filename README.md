@@ -1,57 +1,48 @@
 # Sreenath Suman
 
-### Finance, Data and Business Analysis Through Projects
+**Credit risk · Commercial finance · Business analysis · Data analytics**<br>
+Auckland, New Zealand · [LinkedIn](https://www.linkedin.com/in/sreenathsuman) · [Email](mailto:sreenathsuman1@gmail.com)
 
-I build analytical projects that begin with a business question and end with a practical decision. My portfolio combines financial modelling, predictive analytics, data architecture, reporting and process improvement.
+I build models, dashboards and prototypes to answer practical questions: which loans need attention, why profit missed budget, and where a lending process can go wrong.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sreenath%20Suman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sreenathsuman)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sreenathsuman1@gmail.com)
+**16 projects** · [Featured work](#featured-work) · [More projects](#more-projects) · [Background](#background)
 
-## Selected Project Portfolio
+Open a project title for the methods and findings. **Project ZIP** downloads all public files for that project. Extract the ZIP before opening an interactive dashboard or prototype.
 
-Each repository documents the business problem, analytical method, tools, validation approach, findings and recommended action.
+## Featured work
 
-### Finance and Risk Analytics
+These seven independent projects use synthetic data. The figures illustrate decisions in each case, not results from an employer or a real customer portfolio.
 
-| Project | Business question and approach | Evidence delivered |
-| --- | --- | --- |
-| **[Portfolio Risk Factor Modelling](https://github.com/Sree0-0-9/portfolio-risk-factor-modelling)** | How are technology portfolio returns explained by market, size and value risk? Built monthly returns and estimated a Fama French three factor model using Python and regression diagnostics. | Factor exposure, model fit and residual analysis across **192 monthly observations** for portfolio review and risk communication. |
-| **[Risk Based Loan Pricing Analysis](https://github.com/Sree0-0-9/lendingclub-loan-interest-rate-modelling)** | How do borrower risk characteristics influence loan pricing? Prepared **14,746 lending records** and modelled nonlinear pricing relationships through decision tree regression. | Interpretable evidence connecting credit grade, debt to income and borrower characteristics with interest rate outcomes. |
-| **[Retirement Planning Sensitivity Analysis](https://github.com/Sree0-0-9/superannuation-retirement-planning-sensitivity-analysis)** | Can projected retirement savings support future expenses under changing assumptions? Built an Excel model using annuity logic, Monte Carlo simulation and sensitivity analysis. | Base, best and stress outcomes covering contributions, returns, inflation, salary growth and asset allocation. |
+| Project | What to look for | Files |
+| :--- | :--- | :--- |
+| **01 · [NZ retail banking credit risk](https://github.com/Sree0-0-9/nz-retail-banking-credit-risk)**<br>SQL, DAX, Power BI | Across 2,400 loans, mortgages had **NZ$9.62m** in balances at least 30 days overdue. Personal loans had the highest share overdue at **10.61%**. | [Loans CSV](https://github.com/Sree0-0-9/nz-retail-banking-credit-risk/raw/refs/heads/main/movements.csv)<br>[Summary CSV](https://github.com/Sree0-0-9/nz-retail-banking-credit-risk/raw/refs/heads/main/risk.csv)<br>[Project ZIP](https://github.com/Sree0-0-9/nz-retail-banking-credit-risk/archive/refs/heads/main.zip) |
+| **02 · [Commercial FP&A and rolling forecast](https://github.com/Sree0-0-9/commercial-fpa-rolling-forecast)**<br>Excel, Power Query, Power BI | Why did profit fall **NZ$97,964 below budget** despite higher prices and volume? Close another month and trace the gap to unit costs. | [Excel model](https://github.com/Sree0-0-9/commercial-fpa-rolling-forecast/raw/refs/heads/main/Rolling-Forecast.xlsx)<br>[Inputs CSV](https://github.com/Sree0-0-9/commercial-fpa-rolling-forecast/raw/refs/heads/main/monthly.csv)<br>[Forecast CSV](https://github.com/Sree0-0-9/commercial-fpa-rolling-forecast/raw/refs/heads/main/forecast.csv)<br>[Project ZIP](https://github.com/Sree0-0-9/commercial-fpa-rolling-forecast/archive/refs/heads/main.zip) |
+| **03 · [Digital lending transformation](https://github.com/Sree0-0-9/digital-lending-system-transformation)**<br>BPMN, UML, UAT | Can a loan referral reach the review queue twice? Simulate a timeout in the prototype, then trace **10 requirements to 18 acceptance scenarios**. | [Case study PDF](https://github.com/Sree0-0-9/digital-lending-system-transformation/raw/refs/heads/main/Lending-Case.pdf)<br>[Stories CSV](https://github.com/Sree0-0-9/digital-lending-system-transformation/raw/refs/heads/main/Stories.csv)<br>[Tests CSV](https://github.com/Sree0-0-9/digital-lending-system-transformation/raw/refs/heads/main/UAT.csv)<br>[Project ZIP](https://github.com/Sree0-0-9/digital-lending-system-transformation/archive/refs/heads/main.zip) |
+| **04 · [Customer profitability and pricing](https://github.com/Sree0-0-9/customer-profitability-and-pricing)**<br>SQL, Excel, Power BI | **6 of 30 customers** lost money after product, delivery and support costs. Test when reducing a discount still falls short of the target margin. | [Excel model](https://github.com/Sree0-0-9/customer-profitability-and-pricing/raw/refs/heads/main/Pricing.xlsx)<br>[Orders CSV](https://github.com/Sree0-0-9/customer-profitability-and-pricing/raw/refs/heads/main/orders.csv)<br>[Margins CSV](https://github.com/Sree0-0-9/customer-profitability-and-pricing/raw/refs/heads/main/economics.csv)<br>[Project ZIP](https://github.com/Sree0-0-9/customer-profitability-and-pricing/archive/refs/heads/main.zip) |
+| **05 · [NZ dairy farm credit assessment](https://github.com/Sree0-0-9/nz-dairy-farm-credit-assessment)**<br>Excel, cash flow modelling | A Canterbury farm covers annual debt payments **1.63 times** in the base case. Under combined stress, peak borrowing exceeds its facility by **NZ$12,755**. | [Excel model](https://github.com/Sree0-0-9/nz-dairy-farm-credit-assessment/raw/refs/heads/main/NZ_Dairy_Farm_Credit_Assessment_and_Stress_Test.xlsx)<br>[Project ZIP](https://github.com/Sree0-0-9/nz-dairy-farm-credit-assessment/archive/refs/heads/main.zip) |
+| **06 · [Automated financial reporting](https://github.com/Sree0-0-9/automated-financial-reporting)**<br>Python, SQL | Reconcile **480 ledger entries** across four branches. A duplicate or incomplete input stops the report before publication. | [Ledger CSV](https://github.com/Sree0-0-9/automated-financial-reporting/raw/refs/heads/main/ledger.csv)<br>[Report CSV](https://github.com/Sree0-0-9/automated-financial-reporting/raw/refs/heads/main/sample/report.csv)<br>[Project ZIP](https://github.com/Sree0-0-9/automated-financial-reporting/archive/refs/heads/main.zip) |
+| **07 · [Financial research assistant](https://github.com/Sree0-0-9/financial-research-assistant)**<br>Python, SQLite | Sales rose **NZ$1.8m** but gross profit fell **NZ$150,000**. Check the answer against eight source figures in the offline demo. | [Facts CSV](https://github.com/Sree0-0-9/financial-research-assistant/raw/refs/heads/main/facts.csv)<br>[Worked example](https://github.com/Sree0-0-9/financial-research-assistant/blob/main/Example.md)<br>[Project ZIP](https://github.com/Sree0-0-9/financial-research-assistant/archive/refs/heads/main.zip) |
 
-### Predictive and Customer Analytics
+## More projects
 
-| Project | Business question and approach | Evidence delivered |
-| --- | --- | --- |
-| **[PlatefulNZ Customer Churn Prediction](https://github.com/Sree0-0-9/platefulnz-customer-churn-prediction)** | Which subscription customers are most likely to leave and why? Engineered behavioural features and compared logistic regression, random forest and LightGBM models in R. | Actionable retention drivers covering satisfaction, purchasing behaviour, payment issues and engagement. |
-| **[House Price Prediction](https://github.com/Sree0-0-9/house-price-prediction)** | Which property characteristics best explain residential sale prices? Cleaned imperfect housing data and compared tuned regression models using cross validation. | A reproducible Python workflow with model evaluation, feature importance and valuation focused interpretation. |
-| **[Netflix Content Clustering and Power BI](https://github.com/Sree0-0-9/netflix-content-clustering-powerbi)** | How can catalogue content be grouped to support programming and market decisions? Integrated content and ratings data, applied K means clustering and profiled segments. | R based cluster analysis with PCA visualisation and a Power BI dashboard for genre, country, rating and content trends. |
+| Project | What to look for | Files |
+| :--- | :--- | :--- |
+| **08 · [LendingClub loan pricing](https://github.com/Sree0-0-9/lendingclub-loan-interest-rate-modelling)**<br>Python, regression trees | How do credit grade and debt relative to income relate to loan rates? The model uses **14,746 complete records** from 14,753 loans. | [Loans CSV](https://github.com/Sree0-0-9/lendingclub-loan-interest-rate-modelling/raw/refs/heads/main/loan.csv)<br>[Project ZIP](https://github.com/Sree0-0-9/lendingclub-loan-interest-rate-modelling/archive/refs/heads/main.zip) |
+| **09 · [Portfolio risk factors](https://github.com/Sree0-0-9/portfolio-risk-factor-modelling)**<br>Python, regression | Separate market, size and value effects in a technology portfolio over 192 monthly observations. | [Factors CSV](https://github.com/Sree0-0-9/portfolio-risk-factor-modelling/raw/refs/heads/main/FF3F_Monthly.csv)<br>[Project ZIP](https://github.com/Sree0-0-9/portfolio-risk-factor-modelling/archive/refs/heads/main.zip) |
+| **10 · [PlatefulNZ customer churn](https://github.com/Sree0-0-9/platefulnz-customer-churn-prediction)**<br>R, LightGBM | Compare three models and distinguish customers with payment problems from those dissatisfied with the service. | [Quarto analysis](https://github.com/Sree0-0-9/platefulnz-customer-churn-prediction/raw/refs/heads/main/platefulnz_churn_analysis.qmd)<br>[Poster](https://github.com/Sree0-0-9/platefulnz-customer-churn-prediction/raw/refs/heads/main/Businfo704_PlatefulNZ_Poster.jpg)<br>[Project ZIP](https://github.com/Sree0-0-9/platefulnz-customer-churn-prediction/archive/refs/heads/main.zip) |
+| **11 · [Macroeconomic data warehouse](https://github.com/Sree0-0-9/macroeconomic-data-warehouse-sqlite)**<br>SQL, SQLite | See how shared country and time dimensions support comparisons of GDP, purchasing power and productivity. | [SQL script](https://github.com/Sree0-0-9/macroeconomic-data-warehouse-sqlite/raw/refs/heads/main/macroeconomic_data_warehouse.sql)<br>[Project ZIP](https://github.com/Sree0-0-9/macroeconomic-data-warehouse-sqlite/archive/refs/heads/main.zip) |
+| **12 · [Project scheduling and cost control](https://github.com/Sree0-0-9/conference-project-scheduling-analysis)**<br>ProjectLibre, Excel | Which activities can shorten a conference schedule? Compare the critical path, cost of acceleration and earned value. | [Schedule XLSX](https://github.com/Sree0-0-9/conference-project-scheduling-analysis/raw/refs/heads/main/conference_schedule_scenario_analysis.xlsx)<br>[Earned value XLSX](https://github.com/Sree0-0-9/conference-project-scheduling-analysis/raw/refs/heads/main/earned_value_management_analysis.xlsx)<br>[Project ZIP](https://github.com/Sree0-0-9/conference-project-scheduling-analysis/archive/refs/heads/main.zip) |
+| **13 · [Retirement planning](https://github.com/Sree0-0-9/superannuation-retirement-planning-sensitivity-analysis)**<br>Excel, Monte Carlo simulation | Test whether savings will cover retirement spending as contributions, inflation and market returns change. | [Excel model](https://github.com/Sree0-0-9/superannuation-retirement-planning-sensitivity-analysis/raw/refs/heads/main/superannuation_sensitivity_model.xlsx)<br>[Project ZIP](https://github.com/Sree0-0-9/superannuation-retirement-planning-sensitivity-analysis/archive/refs/heads/main.zip) |
+| **14 · [Netflix catalogue analysis](https://github.com/Sree0-0-9/netflix-content-clustering-powerbi)**<br>R, Power BI | Explore how content groups differ by genre, release year, country and rating across four dashboard pages. | [Clusters CSV](https://github.com/Sree0-0-9/netflix-content-clustering-powerbi/raw/refs/heads/main/netflix_clustering_data.csv)<br>[Titles CSV](https://github.com/Sree0-0-9/netflix-content-clustering-powerbi/raw/refs/heads/main/merged_netflix_imdb_dataset.csv)<br>[Power BI](https://github.com/Sree0-0-9/netflix-content-clustering-powerbi/raw/refs/heads/main/netflix_content_dashboard.pbix)<br>[Project ZIP](https://github.com/Sree0-0-9/netflix-content-clustering-powerbi/archive/refs/heads/main.zip) |
+| **15 · [House price prediction](https://github.com/Sree0-0-9/house-price-prediction)**<br>Python, cross validation | Compare property valuation models and inspect which features explain differences in sale prices. | [Prices CSV](https://github.com/Sree0-0-9/house-price-prediction/raw/refs/heads/main/house_prices.csv)<br>[Project ZIP](https://github.com/Sree0-0-9/house-price-prediction/archive/refs/heads/main.zip) |
+| **16 · [Global tourism recovery](https://github.com/Sree0-0-9/tourism-recovery-analysis)**<br>Python, data integration | Compare visitor arrivals before and after the pandemic using country codes and economic indicators. | [Combined CSV](https://github.com/Sree0-0-9/tourism-recovery-analysis/raw/refs/heads/main/tourism_gdp_combined.csv)<br>[GDP CSV](https://github.com/Sree0-0-9/tourism-recovery-analysis/raw/refs/heads/main/gdp_data.csv)<br>[Codes CSV](https://github.com/Sree0-0-9/tourism-recovery-analysis/raw/refs/heads/main/country_codes.csv)<br>[Project ZIP](https://github.com/Sree0-0-9/tourism-recovery-analysis/archive/refs/heads/main.zip) |
 
-### Data Systems and Business Decision Support
+PlatefulNZ includes the analysis and poster, and the macroeconomic warehouse includes the SQL design. Neither download includes the original source dataset.
 
-| Project | Business question and approach | Evidence delivered |
-| --- | --- | --- |
-| **[Macroeconomic Data Warehouse](https://github.com/Sree0-0-9/macroeconomic-data-warehouse-sqlite)** | How can fragmented economic indicators support repeatable cross country analysis? Designed a SQLite star schema with country, time, measure and activity dimensions. | Reusable fact tables and analytical queries for GDP growth, purchasing power parity expenditure and productivity reporting. |
-| **[Global Tourism Recovery Analysis](https://github.com/Sree0-0-9/tourism-recovery-analysis)** | How did tourism markets recover before, during and after COVID? Standardised country codes and integrated arrivals, GDP and visitor context into a country year panel. | Python analysis showing recovery patterns, economic relationships and markets requiring closer strategic review. |
-| **[Conference Project Scheduling Analysis](https://github.com/Sree0-0-9/conference-project-scheduling-analysis)** | Can a complex event be delivered within its deadline and cost constraints? Compared baseline and accelerated schedules using CPM, PERT, crashing and EVM logic. | ProjectLibre and Excel scenarios identifying critical activities, schedule risk and targeted delivery interventions. |
-
-## How I Build Analytical Work
-
-`Business question` -> `Data preparation` -> `Model or analysis` -> `Validation` -> `Decision and recommendation`
-
-The objective is not simply to produce code or a dashboard. It is to create traceable evidence that a finance, operations or product stakeholder can understand and use.
-
-## Capability Glimpse
-
-| Finance | Data | Business |
-| --- | --- | --- |
-| Financial modelling, forecasting, profitability, risk, sensitivity analysis and business cases | SQL, Python, R, Power BI, DAX, Power Query, Excel, Azure SQL, SQLite and machine learning | Requirements, process mapping, business rules, acceptance criteria, Jira, UAT, reporting and decision support |
-| S&P Global Capital IQ and financial statement analysis | Data quality, dimensional modelling, statistics and visualisation | Oracle ERP, CRM, SharePoint, data governance, documentation and automation |
+## Background
 
 <details>
-<summary><strong>Professional background and qualifications</strong></summary>
-
-<br>
+<summary><strong>Experience, qualifications and tools</strong></summary>
 
 - More than five years across financial services, business performance, analytics and systems improvement.
 - Research Analyst at Technology Investment Network, with earlier analytical roles across Leap Finance, The Muthoot Group and Accenture.
@@ -60,8 +51,6 @@ The objective is not simply to produce code or a dashboard. It is to create trac
 - Certified Counter Terrorist Financing Analyst, two time Employee of the Month and Pan India Top Performer.
 - Based in Auckland with a New Zealand Open Work Visa valid until 3 August 2029, a full New Zealand Driver Licence and active FinTechNZ membership.
 
+**Tools:** Excel, SQL, Power BI, DAX, Power Query, Python, R, Azure SQL, SQLite, Jira, SharePoint, Oracle ERP and S&P Global Capital IQ.
+
 </details>
-
-## Connect
-
-[GitHub](https://github.com/Sree0-0-9) | [LinkedIn](https://www.linkedin.com/in/sreenathsuman) | [Email](mailto:sreenathsuman1@gmail.com)
