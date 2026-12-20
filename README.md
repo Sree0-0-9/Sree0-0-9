@@ -4,7 +4,6 @@
 
 I build analytical projects that begin with a business question and end with a practical decision. My portfolio combines financial modelling, predictive analytics, data architecture, reporting and process improvement.
 
-[![Digital Portfolio](https://img.shields.io/badge/Explore-Digital%20Portfolio-6C63FF?style=for-the-badge)](https://sree0-0-9.github.io/Sreenath_Digital_Resume/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sreenath%20Suman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sreenathsuman)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sreenathsuman1@gmail.com)
 
@@ -65,4 +64,4 @@ The objective is not simply to produce code or a dashboard. It is to create trac
 
 ## Connect
 
-[GitHub](https://github.com/Sree0-0-9) | [LinkedIn](https://www.linkedin.com/in/sreenathsuman) | [Digital Portfolio](https://sree0-0-9.github.io/Sreenath_Digital_Resume/) | [Email](mailto:sreenathsuman1@gmail.com)
+[GitHub](https://github.com/Sree0-0-9) | [LinkedIn](https://www.linkedin.com/in/sreenathsuman) | [Email](mailto:sreenathsuman1@gmail.com)
