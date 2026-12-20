@@ -9,7 +9,7 @@
 
 ## Selected work
 
-I build financial models and test lending workflows. Explore four case studies using synthetic data.
+I turn complex data into clear insights that help teams understand performance, assess risk and improve how they work. These four case studies use synthetic data.
 
 <a href="https://github.com/Sree0-0-9/nz-retail-banking-credit-risk"><picture><source media="(max-width: 660px)" srcset="./art/arrears-sm.png"><img src="./art/arrears.png" width="100%" alt="01. NZ retail banking credit risk | SQL, DAX and Power BI. Mortgages had the largest overdue balance, while personal loans had the highest arrears rate at 10.61%."></picture></a>
 
