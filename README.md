@@ -19,7 +19,15 @@ I turn complex data into clear insights that help teams understand performance, 
 
 <a href="https://github.com/Sree0-0-9/customer-profitability-and-pricing"><picture><source media="(max-width: 660px)" srcset="./art/margin-sm.png"><img src="./art/margin.png" width="100%" alt="04. Customer profitability and pricing | SQL, Excel and Power BI. Six of 30 accounts lost money after direct costs."></picture></a>
 
+Explore two of these cases further: [where loan applications stall](https://github.com/Sree0-0-9/digital-lending-system-transformation/tree/main/funnel) and [how competitor prices affect a renewal quote](https://github.com/Sree0-0-9/customer-profitability-and-pricing/tree/main/market).
+
 ## Project library
+
+### New studies · Synthetic data
+
+- **[NZ banking transaction fraud detection](https://github.com/Sree0-0-9/nz-banking-transaction-fraud)** · With 12 reviews a day, a random forest flagged 98 confirmed cases compared with 61 when ranking payments by value.
+- **[Checkout A/B testing](https://github.com/Sree0-0-9/checkout-ab-testing)** · A shorter checkout lifted conversion by 2.39 percentage points. Why hold the rollout? The test could not rule out too many extra support requests.
+- **[Retail inventory optimisation](https://github.com/Sree0-0-9/retail-inventory-optimisation)** · Compare ten stock policies across six products and see how supplier delays change costs and availability.
 
 ### Finance and operations · Synthetic cases
 
@@ -35,7 +43,7 @@ I turn complex data into clear insights that help teams understand performance, 
 
 ### Customers and markets
 
-- **[PlatefulNZ customer churn](https://github.com/Sree0-0-9/platefulnz-customer-churn-prediction)** · Compare three models and distinguish payment issues from dissatisfaction.
+- **[PlatefulNZ customer churn](https://github.com/Sree0-0-9/platefulnz-customer-churn-prediction)** · Compare three churn models, then explore [customer segments and repeat purchases](https://github.com/Sree0-0-9/platefulnz-customer-churn-prediction/tree/main/retention) in a separate synthetic study.
 - **[Netflix catalogue analysis](https://github.com/Sree0-0-9/netflix-content-clustering-powerbi)** · Explore content groups by country, genre, year and rating in Power BI.
 - **[House price prediction](https://github.com/Sree0-0-9/house-price-prediction)** · Compare valuation models and examine which features explain differences in sale prices.
 
