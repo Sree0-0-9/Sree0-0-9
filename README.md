@@ -23,11 +23,16 @@ Explore two of these cases further: [where loan applications stall](https://gith
 
 ## Project library
 
-### New studies · Synthetic data
+### Latest work · Power BI
+
+- **[NZ property markets and mortgage stress](https://github.com/Sree0-0-9/nz-property-mortgage-risk)** · Using published QV values across eight markets, I tested 200 fictional household profiles. Under combined stress, 140 of 1,600 loan cases showed both high repayments and negative equity.
+- **[Digital banking feedback](https://github.com/Sree0-0-9/digital-banking-feedback)** · Of 35 simulated messages about payments, 25 were negative. See how payment status concerns informed a proposed app change and its acceptance tests.
+- **[Retail inventory optimisation](https://github.com/Sree0-0-9/retail-inventory-optimisation)** · Compare ten stock policies and [three demand forecasts](https://github.com/Sree0-0-9/retail-inventory-optimisation/tree/main/forecast). In the simulation, supplier delays changed which forecast kept inventory costs lowest.
+
+### Banking and checkout · Synthetic data
 
 - **[NZ banking transaction fraud detection](https://github.com/Sree0-0-9/nz-banking-transaction-fraud)** · With 12 reviews a day, a random forest flagged 98 confirmed cases compared with 61 when ranking payments by value.
 - **[Checkout A/B testing](https://github.com/Sree0-0-9/checkout-ab-testing)** · A shorter checkout lifted conversion by 2.39 percentage points. Why hold the rollout? The test could not rule out too many extra support requests.
-- **[Retail inventory optimisation](https://github.com/Sree0-0-9/retail-inventory-optimisation)** · Compare ten stock policies across six products and see how supplier delays change costs and availability.
 
 ### Finance and operations · Synthetic cases
 
