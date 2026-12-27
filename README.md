@@ -11,6 +11,8 @@
 
 I turn complex data into clear insights that help teams understand performance, assess risk and improve how they work. These four case studies use synthetic data.
 
+Explore 21 analytical projects, including 12 interactive Power BI dashboards, with documented methodologies, data quality checks and practical business recommendations.
+
 <a href="https://github.com/Sree0-0-9/nz-retail-banking-credit-risk"><picture><source media="(max-width: 660px)" srcset="./art/arrears-sm.png"><img src="./art/arrears.png" width="100%" alt="01. NZ retail banking credit risk | SQL, DAX and Power BI. Mortgages had the largest overdue balance, while personal loans had the highest arrears rate at 10.61%."></picture></a>
 
 <a href="https://github.com/Sree0-0-9/commercial-fpa-rolling-forecast"><picture><source media="(max-width: 660px)" srcset="./art/forecast-sm.png"><img src="./art/forecast.png" width="100%" alt="02. Commercial FP&A | Excel, Power Query and Power BI. Higher costs left forecast profit NZ$97,964 below budget."></picture></a>
