@@ -7,7 +7,7 @@
   <a href="#about"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./art/nav-about.png" width="42%"><img src="./art/nav-about.png" width="132" alt="About"></picture></a>
 </p>
 
-## Selected work
+## The Signal
 
 I turn complex data into clear insights that help teams understand performance, assess risk and improve how they work. These four case studies use synthetic data.
 
